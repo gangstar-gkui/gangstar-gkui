@@ -6,3 +6,4 @@
 - Completed room: [Defensive Security Intro](https://tryhackme.com/room/defensivesecurityintro?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-11&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Search Skills](https://tryhackme.com/room/searchskillscS?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-11&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspt15vm?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-11&sharerId=6acb7adb563ce7a5b8744c53)
+- Completed room: [Windows Fundamentals 1](https://tryhackme.com/room/windowsfundamentals1xbx?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-12&sharerId=6acb7adb563ce7a5b8744c53)
