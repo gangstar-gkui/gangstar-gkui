@@ -10,3 +10,4 @@
 - Completed room: [Windows Fundamentals 2](https://tryhackme.com/room/windowsfundamentals2x0x?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-12&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Windows Command Line](https://tryhackme.com/room/windowscommandline?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-13&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Networking Concepts](https://tryhackme.com/room/networkingconcepts?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-14&sharerId=6acb7adb563ce7a5b8744c53)
+- Completed room: [Cryptography Basics](https://tryhackme.com/room/cryptographybasics?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-14&sharerId=6acb7adb563ce7a5b8744c53)
