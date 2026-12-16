@@ -12,3 +12,4 @@
 - Completed room: [Networking Concepts](https://tryhackme.com/room/networkingconcepts?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-14&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Cryptography Basics](https://tryhackme.com/room/cryptographybasics?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-14&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Metasploit Intro](https://tryhackme.com/room/metasploitintro?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-15&sharerId=6acb7adb563ce7a5b8744c53)
+- Completed room: [Blue](https://tryhackme.com/room/blue?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-16&sharerId=6acb7adb563ce7a5b8744c53)
