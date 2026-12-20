@@ -15,3 +15,4 @@
 - Completed room: [Blue](https://tryhackme.com/room/blue?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-16&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Web Application Basics](https://tryhackme.com/room/webapplicationbasics?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-17&sharerId=6acb7adb563ce7a5b8744c53)
 - [TryHackMe Recap Me 2026](https://tryhackme.com/recapme-2026/iconpoker?side=red&utm_campaign=social_share&utm_medium=social&utm_content=recapme26&utm_source=copy&share_date=2026-12-17&sharerId=6acb7adb563ce7a5b8744c53)
+- Completed room: [Hydra](https://tryhackme.com/room/hydra?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-20&sharerId=6acb7adb563ce7a5b8744c53)
