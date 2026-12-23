@@ -18,3 +18,4 @@
 - Completed room: [Hydra](https://tryhackme.com/room/hydra?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-20&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [SOC Fundamentals](https://tryhackme.com/room/socfundamentals?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-21&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Intro to SIEM](https://tryhackme.com/room/introtosiem?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-22&sharerId=6acb7adb563ce7a5b8744c53)
+- Completed room: [CyberChef Basics](https://tryhackme.com/room/cyberchefbasics?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-23&sharerId=6acb7adb563ce7a5b8744c53)
