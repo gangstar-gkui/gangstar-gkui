@@ -21,3 +21,4 @@
 - Completed room: [CyberChef Basics](https://tryhackme.com/room/cyberchefbasics?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-23&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Security Principles](https://tryhackme.com/room/securityprinciples?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-24&sharerId=6acb7adb563ce7a5b8744c53)
 - Completed room: [Careers in Cyber](https://tryhackme.com/room/careersincybersnwtz?utm_campaign=social_share&utm_medium=social&utm_content=share-completed-room&utm_source=copy&share_date=2026-12-24&sharerId=6acb7adb563ce7a5b8744c53)
+- Completed room: [Training](https://tryhackme.com/room/training?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-25&sharerId=6acb7adb563ce7a5b8744c53)
